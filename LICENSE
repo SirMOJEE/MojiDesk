@@ -1,0 +1,29 @@
+MojiDesk — License
+==================
+
+DRAFT — pending final decision by the project owner before the first
+public release. Do not treat this draft as a granted license yet.
+
+Copyright (c) 2026 the MojiDesk project owner. All rights reserved.
+
+Subject to the final license decision, the intended terms are:
+
+1. You may download and use the official MojiDesk binaries published
+   in this repository for your own personal use, free of charge.
+2. You may not sell, rent, or commercially redistribute the binaries,
+   and you may not present modified builds as official MojiDesk
+   releases.
+3. The source code is not published in this repository and no rights
+   to it are granted by this file.
+4. Third-party components included in the downloads (such as
+   libjpeg-turbo and LZ4) remain under their own licenses; their
+   copyright and license notices are included in each download
+   package and must be kept with any permitted copy.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
