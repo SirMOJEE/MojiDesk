@@ -1,0 +1,28 @@
+{
+  "product": "MojiDesk",
+  "version": "0.2.0-beta.7",
+  "release_channel": "beta",
+  "driver": {
+    "package": "Server x64",
+    "version": "26.12.3",
+    "source": "https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/tag/26.12.3",
+    "license": "MIT",
+    "catalog_signer": "SignPath Foundation",
+    "upstream_zip_sha256": "9238068c6288e05445381e7bfb111d71e1a554d44f5f9293d5156d181c83c066"
+  },
+  "files": [
+    {
+      "name": "MojiDesk-Server-x64.zip",
+      "architecture": "x64",
+      "size_bytes": 1162921,
+      "sha256": "61791c4804d91d1276877398af39b566aa44ca24a3346f001fc6448646014bdf"
+    },
+    {
+      "name": "MojiDesk-Viewer-x86.zip",
+      "architecture": "x86",
+      "size_bytes": 826760,
+      "sha256": "487b836ee28da02255b45ed5ea9b5aa248400abb06b766f1a494180f78b02f33"
+    }
+  ],
+  "windows_file_version": "0.2.0.7"
+}
